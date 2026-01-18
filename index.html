@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mindssarthi Mental Health Platform</title>
+
+  <!-- LangFlow Embedded Chat Script -->
+  <script
+    src="https://cdn.jsdelivr.net/gh/logspace-ai/langflow-embedded-chat@v1.0.7/dist/build/static/js/bundle.min.js"></script>
+</head>
+
+<body>
+  <!-- Your React App -->
+  <div id="root"></div>
+
+  <!-- LangFlow AI Therapist Chat -->
+  <langflow-chat window_title="MindSaarthi – AI Therapist" flow_id="16ce6e36-1a8d-47ac-9832-b5aa4ae13dd7"
+    host_url="https://aws-us-east-2.langflow.datastax.com/lf/6327827d-3c34-4d82-a5e0-09a3adb65f35" additional_headers='{
+      "Authorization":"",
+      "X-DataStax-Current-Org":"e21c6744-801a-4bc0-aca8-7ee50170ce5f",
+      "Content-Type":"application/json",
+      "Accept":"application/json"
+    }'>
+  </langflow-chat>
+
+  <!-- React Entry -->
+  <script type="module" src="/src/main.tsx"></script>
+</body>
+
+</html>
