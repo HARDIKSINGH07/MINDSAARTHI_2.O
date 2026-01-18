@@ -286,7 +286,7 @@ export function CrisisModePage({ onNavigate }: CrisisModePageProps) {
             <Phone className="w-5 h-5 text-white" />
             <div className="text-left">
               <div className="text-white">Crisis Hotline</div>
-              <div className="text-white/80" style={{ fontSize: '0.85rem' }}>Call 988</div>
+              <div className="text-white/80" style={{ fontSize: '0.85rem' }}>Call 14416</div>
             </div>
           </motion.a>
 
